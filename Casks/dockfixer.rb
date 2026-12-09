@@ -1,6 +1,6 @@
 cask "dockfixer" do
-  version "1.0.2"
-  sha256 "d517d9d79939598d2da3a28f0e5d9b507c16677441d57c6d2a00da29919bb6e3"
+  version "1.0.4"
+  sha256 "8ddc3521a8932f024670e8f3798349ae51d6669157495244a94b1230c33ff8fa"
 
   url "https://github.com/ReppDen/dockfixer/releases/download/v#{version}/DockFixer-#{version}.zip"
   name "DockFixer"
